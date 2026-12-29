@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fraud-copilot"
+version = "0.1.0"
+description = "Agentic fraud investigation copilot with GraphRAG and an evaluation harness"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "langchain-core>=1.0",
+    "langchain-google-genai>=4.0",
+    "langchain-groq>=1.0",
+    "langgraph>=1.0",
+    "networkx>=3.2",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "xgboost>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+ui = ["streamlit>=1.40"]
+# torch 2.16 removed torch.jit.script, which torch-geometric 2.8 still needs.
+gnn = ["torch>=2.2,<2.16", "torch-geometric>=2.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

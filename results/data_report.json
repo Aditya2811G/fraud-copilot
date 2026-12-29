@@ -1,0 +1,25 @@
+{
+  "rows": 590540,
+  "duplicate_ids": 0,
+  "frauds": 20663,
+  "fraud_rate": 0.03499,
+  "matches_published_size": true,
+  "inferred_accounts": 217020,
+  "device_fingerprints": 9435,
+  "share_with_device": 0.2009,
+  "most_accounts_on_one_device": 2893,
+  "splits": {
+    "test": {
+      "rows": 118108,
+      "fraud_rate": 0.03441
+    },
+    "validation": {
+      "rows": 59054,
+      "fraud_rate": 0.0349
+    },
+    "train": {
+      "rows": 413378,
+      "fraud_rate": 0.03517
+    }
+  }
+}

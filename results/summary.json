@@ -1,0 +1,165 @@
+{
+  "prompt_version": "727e81de",
+  "xgboost_alone": {
+    "cases": 25,
+    "accuracy": 0.68,
+    "accuracy_95ci": [
+      0.484,
+      0.828
+    ],
+    "false_alarms": 0,
+    "missed_frauds": 8,
+    "undecided": 0
+  },
+  "history_rule": {
+    "cases": 25,
+    "accuracy": 0.64,
+    "accuracy_95ci": [
+      0.445,
+      0.798
+    ],
+    "false_alarms": 0,
+    "missed_frauds": 9,
+    "undecided": 0
+  },
+  "setups": {
+    "gemini-3.5-flash-lite, with graph": {
+      "cases": 25,
+      "accuracy": 0.72,
+      "accuracy_95ci": [
+        0.524,
+        0.857
+      ],
+      "false_alarms": 0,
+      "missed_frauds": 7,
+      "undecided": 0,
+      "valid_tool_calls": 1.0,
+      "expected_tools_used": 1.0,
+      "claims": 102,
+      "faithfulness_before_review": 0.902,
+      "claims_rejected": 14,
+      "p50_seconds": 7.5,
+      "p95_seconds": 16.4,
+      "cost_per_case_usd": 0.00296,
+      "requests_per_case": 4.0
+    },
+    "gemini-3.5-flash-lite, no graph": {
+      "cases": 25,
+      "accuracy": 0.72,
+      "accuracy_95ci": [
+        0.524,
+        0.857
+      ],
+      "false_alarms": 1,
+      "missed_frauds": 6,
+      "undecided": 0,
+      "valid_tool_calls": 1.0,
+      "expected_tools_used": 1.0,
+      "claims": 101,
+      "faithfulness_before_review": 0.941,
+      "claims_rejected": 13,
+      "p50_seconds": 8.5,
+      "p95_seconds": 34.5,
+      "cost_per_case_usd": 0.00306,
+      "requests_per_case": 4.6
+    },
+    "gpt-oss-120b, with graph": {
+      "cases": 5,
+      "accuracy": 0.6,
+      "accuracy_95ci": [
+        0.231,
+        0.882
+      ],
+      "false_alarms": 0,
+      "missed_frauds": 2,
+      "undecided": 0,
+      "valid_tool_calls": 1.0,
+      "expected_tools_used": 0.917,
+      "claims": 26,
+      "faithfulness_before_review": 0.962,
+      "claims_rejected": 6,
+      "p50_seconds": 5.4,
+      "p95_seconds": 8.1,
+      "cost_per_case_usd": 0.00293,
+      "requests_per_case": 5.2
+    },
+    "gpt-oss-20b, with graph": {
+      "cases": 16,
+      "accuracy": 0.75,
+      "accuracy_95ci": [
+        0.505,
+        0.898
+      ],
+      "false_alarms": 0,
+      "missed_frauds": 4,
+      "undecided": 0,
+      "valid_tool_calls": 0.692,
+      "expected_tools_used": 1.0,
+      "claims": 70,
+      "faithfulness_before_review": 0.9,
+      "claims_rejected": 14,
+      "p50_seconds": 4.2,
+      "p95_seconds": 5.2,
+      "cost_per_case_usd": 0.00144,
+      "requests_per_case": 6.0
+    }
+  },
+  "comparisons": {
+    "gemini-3.5-flash-lite, with graph vs gemini-3.5-flash-lite, no graph": {
+      "shared_cases": 25,
+      "accuracy_a": 0.72,
+      "accuracy_b": 0.72,
+      "only_a_right": 3,
+      "only_b_right": 3,
+      "p_value": 1.0
+    },
+    "gemini-3.5-flash-lite, with graph vs gpt-oss-120b, with graph": {
+      "shared_cases": 5,
+      "accuracy_a": 0.6,
+      "accuracy_b": 0.6,
+      "only_a_right": 0,
+      "only_b_right": 0,
+      "p_value": 1.0
+    },
+    "gemini-3.5-flash-lite, with graph vs gpt-oss-20b, with graph": {
+      "shared_cases": 16,
+      "accuracy_a": 0.75,
+      "accuracy_b": 0.75,
+      "only_a_right": 0,
+      "only_b_right": 0,
+      "p_value": 1.0
+    },
+    "gpt-oss-120b, with graph vs gpt-oss-20b, with graph": {
+      "shared_cases": 5,
+      "accuracy_a": 0.6,
+      "accuracy_b": 0.6,
+      "only_a_right": 0,
+      "only_b_right": 0,
+      "p_value": 1.0
+    }
+  },
+  "human_audit": null,
+  "xgboost_full_test": {
+    "trees_used": 590,
+    "threshold": 0.22148366272449493,
+    "validation": {
+      "rows": 59054,
+      "fraud_rate": 0.0349,
+      "pr_auc": 0.6512,
+      "roc_auc": 0.9347,
+      "precision": 0.7417,
+      "recall": 0.5546,
+      "flagged": 1541
+    },
+    "test": {
+      "rows": 118108,
+      "fraud_rate": 0.03441,
+      "pr_auc": 0.5066,
+      "roc_auc": 0.904,
+      "precision": 0.5823,
+      "recall": 0.4446,
+      "flagged": 3103
+    }
+  },
+  "gnn": null
+}

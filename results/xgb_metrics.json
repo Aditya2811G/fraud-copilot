@@ -1,0 +1,22 @@
+{
+  "trees_used": 590,
+  "threshold": 0.22148366272449493,
+  "validation": {
+    "rows": 59054,
+    "fraud_rate": 0.0349,
+    "pr_auc": 0.6512,
+    "roc_auc": 0.9347,
+    "precision": 0.7417,
+    "recall": 0.5546,
+    "flagged": 1541
+  },
+  "test": {
+    "rows": 118108,
+    "fraud_rate": 0.03441,
+    "pr_auc": 0.5066,
+    "roc_auc": 0.904,
+    "precision": 0.5823,
+    "recall": 0.4446,
+    "flagged": 3103
+  }
+}

@@ -1,0 +1,10 @@
+# Kaggle rules: never commit the data. runs/ holds rows quoted as evidence.
+data/
+runs/
+models/
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+results/return_summary.md
